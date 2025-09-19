@@ -1,0 +1,33 @@
+/* home================= */
+.home {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url(../img/imgi_12_hero-bg.jpg);
+  background-position: center center;
+  background-size: cover;
+  background-attachment: fixed;
+}
+.home h1 {
+  font-weight: 600;
+  font-size: 72px;
+}
+/* nav==================================== */
+.navbar a {
+  color: white;
+  font-size: 16px;
+}
+.navbar li {
+  padding: 5px;
+}
+/* about======================================= */
+.item1 img {
+  width: 150px;
+  height: 150px;
+}
+.item2 h1::before {
+  content: "";
+  position: absolute;
+  height: 3px;
+  background-color: #0078ff;
+  width: 100px;
+  bottom: -12px;
+}
