@@ -1,0 +1,794 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Devfolio</title>
+    <link rel="stylesheet" href="./css/all.min.css" />
+    <link rel="stylesheet" href="./js/bootstrap.min.css" />
+    <link rel="stylesheet" href="./css/style.css" />
+    <link rel="stylesheet" href="./css/media.css" />
+  </head>
+  <body data-bs-spy="scroll" data-bs-target="#navv">
+    <!-- navbar====================================================== -->
+
+    <nav
+      id="navv"
+      class="navbar fixed-top navbar-expand-lg navbar-dark nav-underline"
+    >
+      <div class="container-md">
+        <a class="navbar-brand p-2 fw-semibold fs-2" href="#">DevFolio</a>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0 p-2 fw-semibold px-3">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#home"
+                >HOME</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#about">ABOUT</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">SERVICES</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">WORK</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">BLOG</a>
+            </li>
+
+            <li class="dropdown nav-item">
+              <a
+                class="nav-link dropdown-toggle"
+                type="button"
+                data-bs-toggle="dropdown"
+                aria-expanded="false"
+              >
+                DROP DOWN
+              </a>
+              <ul class="dropdown-menu dropdown-menu-dark">
+                <li><a class="dropdown-item active" href="#">Drop Down1</a></li>
+
+                <li>
+                  <a
+                    class="nav-link dropdown-toggle"
+                    type="button"
+                    data-bs-toggle="dropdown"
+                    aria-expanded="false"
+                  >
+                    Deep Drop Down
+                  </a>
+                  <ul class="dropdown-menu dropdown-menu-dark">
+                    <li>
+                      <a class="dropdown-item" href="#"> Drop Down1</a>
+                    </li>
+                    <li>
+                      <a class="dropdown-item" href="#"> Drop Down2</a>
+                    </li>
+                    <li>
+                      <a class="dropdown-item" href="#"> Drop Down3</a>
+                    </li>
+                  </ul>
+                </li>
+
+                <li>
+                  <a class="dropdown-item" href="#"> Drop Down2</a>
+                </li>
+                <li>
+                  <a class="dropdown-item" href="#"> Drop Down3</a>
+                </li>
+                <li>
+                  <a class="dropdown-item" href="#"> Drop Down4</a>
+                </li>
+              </ul>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">CONTACT</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <!--home ========================================================= -->
+    <div
+      id="home"
+      class="home vh-100 d-flex align-items-center justify-content-center"
+    >
+      <div class="container-md text-white text-center p-2">
+        <h1 class="p-4">I am Morgan Freeman</h1>
+        <h2><span class="fs-1 fw-semibold" id="element">Designer</span></h2>
+      </div>
+    </div>
+
+    <!-- about=========================================================== -->
+    <div id="about" class="about my-5 py-2 pe-0 ps-0 bg-body-tertiary">
+      <div class="container-md bg-white border border-2 border-light-subtle">
+        <div class="contact d-md-flex w-100">
+          <div class="info d-flex flex-column w-50">
+            <div class="item1 d-flex justify-content-around p-3">
+              <img
+                src="./img/imgi_1_testimonial-2.jpg"
+                alt=""
+                class="d-block border-1 rounded-3"
+              />
+              <div class="img-info">
+                <p>Name :<span class="text-muted pb-2">Morgan Freeman</span></p>
+                <p>
+                  Profile:<span class="text-muted"> full stack developer</span>
+                </p>
+                <p>
+                  Email:<span class="text-muted"> contact@example.com</span>
+                </p>
+                <p>Phone:<span class="text-muted"> (617) 557-0089</span></p>
+              </div>
+            </div>
+
+            <div class="skills p-2 align-items-start p">
+              <p class="fw-semibold">skill</p>
+
+              <p class="text-muted pt-2">HTML 85%</p>
+              <div
+                class="progress rounded-0"
+                role="progressbar"
+                aria-label="Example 10px high"
+                aria-valuenow="50"
+                aria-valuemin="0"
+                aria-valuemax="100"
+                style="height: 10px"
+              >
+                <div class="progress-bar" style="width: 85%"></div>
+              </div>
+
+              <p class="text-muted pt-2">CSS3 75%</p>
+              <div
+                class="progress rounded-0"
+                role="progressbar"
+                aria-label="Example 10px high"
+                aria-valuenow="50"
+                aria-valuemin="0"
+                aria-valuemax="100"
+                style="height: 10px"
+              >
+                <div class="progress-bar" style="width: 75%"></div>
+              </div>
+              <p class="text-muted pt-2">PHP 50%</p>
+              <div
+                class="progress rounded-0"
+                role="progressbar"
+                aria-label="Example 10px high"
+                aria-valuenow="50"
+                aria-valuemin="0"
+                aria-valuemax="100"
+                style="height: 10px"
+              >
+                <div class="progress-bar" style="width: 50%"></div>
+              </div>
+              <p class="text-muted pt-2">JAVASCRIPT 90%</p>
+              <div
+                class="progress rounded-0"
+                role="progressbar"
+                aria-label="Example 10px high"
+                aria-valuenow="50"
+                aria-valuemin="0"
+                aria-valuemax="100"
+                style="height: 10px"
+              >
+                <div class="progress-bar" style="width: 90%"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="item2 p-3 w-50">
+            <h1 class="fs-3 fw-semibold position-relative">About me</h1>
+            <p class="text-black-50 pb-2 pt-3">
+              Curabitur non nulla sit amet nisl tempus convallis quis ac lectus.
+              Curabitur arcu erat, accumsan id imperdiet et, porttitor at sem.
+              Praesent sapien massa, convallis a pellentesque nec, egestas non
+              nisi. Nulla porttitor accumsan tincidunt.
+            </p>
+            <p class="text-black-50 pb-2">
+              Mauris blandit aliquet elit, eget tincidunt nibh pulvinar a.
+              Vivamus suscipit tortor eget felis porttitor volutpat. Vestibulum
+              ac diam sit amet quam vehicula elementum sed sit amet dui.
+              porttitor at sem.
+            </p>
+            <p class="text-black-50 pb-2">
+              Nulla porttitor accumsan tincidunt. Quisque velit nisi, pretium ut
+              lacinia in, elementum id enim. Nulla porttitor accumsan tincidunt.
+              Mauris blandit aliquet elit, eget tincidunt nibh pulvinar a.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ======================================================================== -->
+    <!-- services============================================================================ -->
+    <div id="service" class="service-page bg-body-secondary">
+      <h1 class="text-center h1 py-5">SERVICES.</h1>
+      <div class="container-md">
+        <div class="row">
+          <div class="col-md-4">
+            <div class="card1 text-center bg-light p-5">
+              <div
+                class="bg-body-secondary border border-3 width m-auto rounded-circle d-flex justify-content-center align-items-center"
+              >
+                <i class="fa-solid fa-laptop w-100" style="color: #000000"></i>
+              </div>
+              <h1 class="fs-4 fw-bold">web design</h1>
+              <p>
+                lorem Ipsum is simply dummy text of the Lorem Ipsum has been the
+                industry's standard dummy text ever
+              </p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card1 text-center bg-light p-5">
+              <div
+                class="bg-body-secondary border border-3 width m-auto rounded-circle d-flex justify-content-center align-items-center"
+              >
+                <i class="fa-solid fa-laptop w-100" style="color: #000000"></i>
+              </div>
+              <h1 class="fs-4 fw-bold">branding</h1>
+              <p>
+                lorem Ipsum is simply dummy text of the Lorem Ipsum has been the
+                industry's standard dummy text ever
+              </p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card1 text-center bg-light p-5">
+              <div
+                class="bg-body-secondary border border-3 width m-auto rounded-circle d-flex justify-content-center align-items-center"
+              >
+                <i class="fa-solid fa-laptop w-100" style="color: #000000"></i>
+              </div>
+              <h1 class="fs-4 fw-bold">development</h1>
+              <p>
+                lorem Ipsum is simply dummy text of the Lorem Ipsum has been the
+                industry's standard dummy text ever
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- -------------------------------------------->
+      <div class="container-md py-3">
+        <div class="row">
+          <div class="col-md-4">
+            <div class="card1 text-center bg-light p-5">
+              <div
+                class="bg-body-secondary border border-3 width m-auto rounded-circle d-flex justify-content-center align-items-center"
+              >
+                <i class="fa-solid fa-laptop w-100" style="color: #000000"></i>
+              </div>
+              <h1 class="fs-4 fw-bold">creative design</h1>
+              <p>
+                lorem Ipsum is simply dummy text of the Lorem Ipsum has been the
+                industry's standard dummy text ever
+              </p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card1 text-center bg-light p-5">
+              <div
+                class="bg-body-secondary border border-3 width m-auto rounded-circle d-flex justify-content-center align-items-center"
+              >
+                <i class="fa-solid fa-laptop w-100" style="color: #000000"></i>
+              </div>
+              <h1 class="fs-4 fw-bold">fully responsive</h1>
+              <p>
+                lorem Ipsum is simply dummy text of the Lorem Ipsum has been the
+                industry's standard dummy text ever
+              </p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card1 text-center bg-light p-5">
+              <div
+                class="bg-body-secondary border border-3 width m-auto rounded-circle d-flex justify-content-center align-items-center"
+              >
+                <i class="fa-solid fa-laptop w-100" style="color: #000000"></i>
+              </div>
+              <h1 class="fs-4 fw-bold">Retina ready</h1>
+              <p>
+                lorem Ipsum is simply dummy text of the Lorem Ipsum has been the
+                industry's standard dummy text ever
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- service end========================================================================= -->
+    <!-- portofolio======================================================================= -->
+
+    <div id="works" class="portofolio">
+      <div class="p-5 m-2 text-center m-auto">
+        <h1 class="fw-bolder fs-1">Portfolio.</h1>
+      </div>
+      <ul
+        class="nav nav-pills mb-3 w-25 mx-auto nav-underline"
+        id="pills-tab"
+        role="tablist"
+      >
+        <li class="nav-item" role="presentation">
+          <button
+            class="nav-link active"
+            id="pills-all-tab"
+            data-bs-toggle="pill"
+            data-bs-target="#pills-all"
+            type="button"
+            role="tab"
+            aria-controls="pills-all-tab"
+            aria-selected="true"
+          >
+            All
+          </button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button
+            class="nav-link"
+            id="pills-brand-tab"
+            data-bs-toggle="pill"
+            data-bs-target="#pills-brand"
+            type="button"
+            role="tab"
+            aria-controls="pills-profile-brand"
+            aria-selected="false"
+          >
+            Brand
+          </button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button
+            class="nav-link"
+            id="pills-design-tab"
+            data-bs-toggle="pill"
+            data-bs-target="#pills-design"
+            type="button"
+            role="tab"
+            aria-controls="pills-design-tab"
+            aria-selected="false"
+          >
+            Design
+          </button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button
+            class="nav-link"
+            id="pills-graphic-tab"
+            data-bs-toggle="pill"
+            data-bs-target="#pills-graphic"
+            type="button"
+            role="tab"
+            aria-controls="pills-graphic-tab"
+            aria-selected="false"
+          >
+            Graphic
+          </button>
+        </li>
+      </ul>
+      <div class="tab-content" id="pills-tabcontent">
+        <div
+          class="tab-pane fade show active"
+          id="pills-all-tab"
+          role="tabpanel"
+          aria-labelledby="pills-all-tab"
+          tabindex="0"
+        >
+          <div class="container-md w-75">
+            <div class="row p-4">
+              <div class="col-sm-12 col-md-6 col-lg-4">
+                <div class="item">
+                  <img class="d-block w-100" src="./img/imgi_2_work-1.jpg" />
+                </div>
+              </div>
+              <div class="col-sm-12 col-md-6 col-lg-4">
+                <div class="item">
+                  <img class="d-block w-100" src="./img/imgi_3_work-2.jpg" />
+                </div>
+              </div>
+              <div class="col-sm-12 col-md-6 col-lg-4">
+                <div class="item">
+                  <img class="d-block w-100" src="./img/imgi_4_work-3.jpg" />
+                </div>
+              </div>
+            </div>
+
+            <div class="row p-4">
+              <div class="col-sm-12 col-md-6 col-lg-4">
+                <div class="item">
+                  <img class="d-block w-100" src="./img/imgi_5_work-4.jpg" />
+                </div>
+              </div>
+              <div class="col-sm-12 col-md-6 col-lg-4">
+                <div class="item">
+                  <img class="d-block w-100" src="./img/imgi_6_work-5.jpg" />
+                </div>
+              </div>
+              <div class="col-sm-12 col-md-6 col-lg-4">
+                <div class="item">
+                  <img class="d-block w-100" src="./img/imgi_7_work-6.jpg" />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div
+          class="tab-pane fade"
+          id="pills-brand"
+          role="tabpanel"
+          aria-labelledby="pills-brand-tab"
+          tabindex="0"
+        >
+          <div class="container-md">
+            <div class="row">
+              <div class="col-sm-12 col-md-6 col-lg-4">
+                <div class="item">
+                  <img class="d-block w-100" src="./img/imgi_5_work-4.jpg" />
+                </div>
+              </div>
+              <div class="col-sm-12 col-md-6 col-lg-4">
+                <div class="item">
+                  <img class="d-block w-100" src="./img/imgi_7_work-6.jpg" />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div
+          class="tab-pane fade"
+          id="pills-design"
+          role="tabpanel"
+          aria-labelledby="pills-design-tab"
+          tabindex="0"
+        >
+          <div class="container-md">
+            <div class="row">
+              <div class="col-sm-12 col-md-6 col-lg-4">
+                <div class="item d-block">
+                  <img class="d-block w-100" src="./img/imgi_2_work-1.jpg" />
+                </div>
+              </div>
+              <div class="col-sm-12 col-md-6 col-lg-4">
+                <div class="item d-block">
+                  <img class="d-block w-100" src="./img/imgi_3_work-2.jpg" />
+                </div>
+              </div>
+              <div class="col-sm-12 col-md-6 col-lg-4">
+                <div class="item d-block">
+                  <img class="d-block w-100" src="./img/imgi_4_work-3.jpg" />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div
+          class="tab-pane fade"
+          id="pills-graphic"
+          role="tabpanel"
+          aria-labelledby="pills-graphic-tab"
+          tabindex="0"
+        >
+          <div class="container-md">
+            <div class="row">
+              <div class="col-sm-12 col-md-6 col-lg-4">
+                <div class="item">
+                  <img class="d-block w-100" src="./img/imgi_2_work-1.jpg" />
+                </div>
+              </div>
+              <div class="col-sm-12 col-md-6 col-lg-4">
+                <div class="item">
+                  <img class="d-block w-100" src="./img/imgi_4_work-3.jpg" />
+                </div>
+              </div>
+              <div class="col-sm-12 col-md-6 col-lg-4">
+                <div class="item">
+                  <img class="d-block w-100" src="./img/imgi_6_work-5.jpg" />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- ======================================================================================-->
+
+    <!-- client start =======================================================-->
+
+    <div id="client" class="client p-5 bg-body-secondary my-5">
+      <h1 class="text-center fw-bold p-5">Testimonials.</h1>
+      <div class="container">
+        <div
+          id="carouselExampleAutoplaying"
+          class="carousel slide"
+          data-bs-ride="carousel"
+        >
+          <div class="carousel-inner d-flex flex-wrap">
+            <div class="carousel-item w-50 text-center m-auto active">
+              <img
+                src="./img/imgi_1_testimonial-2.jpg"
+                class="d-block rounded-circle mx-auto slider-img"
+                alt="..."
+              />
+              <p class="w-100 py-4 fs-6 text-muted text-center">
+                Lorem Ipsum has been the industry's standard dummy text ever
+                since the when an unknown printer took a galley of type and
+                scrambled it to make a type specimen book.
+              </p>
+              <h1 class="fs-6">Alex smith</h1>
+              <h6 class="text-muted">envato customer</h6>
+            </div>
+            <div class="carousel-item w-50 m-auto text-center">
+              <img
+                src="./img/imgi_1_testimonial-2.jpg"
+                class="d-block rounded-circle mx-auto slider-img"
+                alt="..."
+              />
+              <p class="w-100 py-4 fs-6 text-muted text-center">
+                Lorem Ipsum has been the industry's standard dummy text ever
+                since the when an unknown printer took a galley of type and
+                scrambled it to make a type specimen book.
+              </p>
+              <h1 class="fs-6">Alex smith</h1>
+              <h6 class="text-muted">envato customer</h6>
+            </div>
+            <div class="carousel-item w-50 m-auto text-center">
+              <img
+                src="./img/imgi_1_testimonial-2.jpg"
+                class="d-block rounded-circle mx-auto slider-img"
+                alt="..."
+              />
+
+              <p class="w-100 py-4 fs-6 text-muted text-center">
+                Lorem Ipsum has been the industry's standard dummy text ever
+                since the when an unknown printer took a galley of type and
+                scrambled it to make a type specimen book.
+              </p>
+              <h1 class="fs-6">Alex smith</h1>
+              <h6 class="text-muted">envato customer</h6>
+            </div>
+          </div>
+          <div class="carousel-indicators position-static">
+            <button
+              type="button"
+              data-bs-target="#carouselExampleIndicators"
+              data-bs-slide-to="0"
+              class="active"
+              aria-current="true"
+              aria-label="Slide 1"
+            ></button>
+            <button
+              type="button"
+              data-bs-target="#carouselExampleIndicators"
+              data-bs-slide-to="1"
+              aria-label="Slide 2"
+            ></button>
+            <button
+              type="button"
+              data-bs-target="#carouselExampleIndicators"
+              data-bs-slide-to="2"
+              aria-label="Slide 3"
+            ></button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!--  ================================================  -->
+    <div class="space my-2 py-2 bg-white w-100">
+      <div class="container-fluid bg-white w-75 h-50">
+        <div class="row px-5 py-5 m-auto">
+          <div
+            class="col-md-12 col-lg-3 text-center d-flex justify-content-center align-items-center"
+          >
+            <div class="item">
+              <i class="fa-solid fa-users-line fs-2 text-black"></i>
+              <h4 class="fw-bold">850</h4>
+              <span class="fw-semibold text-black-50">Happy Customers</span>
+            </div>
+          </div>
+          <div
+            class="col-md-12 col-lg-3 text-center d-flex justify-content-center align-items-center"
+          >
+            <div class="item">
+              <i class="fa-solid fa-thumbs-up text-black fs-2"></i>
+              <h4 class="fw-bold">230</h4>
+              <span class="fw-semibold text-black-50">Complete Projects</span>
+            </div>
+          </div>
+          <div
+            class="col-md-12 col-lg-3 text-center d-flex justify-content-center align-items-center"
+          >
+            <div class="item">
+              <i class="fa fa-bullhorn fs-2 text-black"></i>
+              <h4 class="fw-bold">9450</h4>
+              <span class="fw-semibold text-black-50"> Lines Of Code</span>
+            </div>
+          </div>
+          <div
+            class="col-md-12 col-lg-3 text-center d-flex justify-content-center align-items-center"
+          >
+            <div class="item">
+              <i class="fa fa-cloud-download fs-2 text-black"></i>
+              <h4 class="fw-bold">7800</h4>
+              <span class="fw-semibold text-black-50"> Files Downloaded</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ================================================================================== -->
+    <!-- team ====================================================================-->
+    <div class="team my-5 py-3" id="team">
+      <div class="container mx-auto">
+        <h2 class="text-center p-5 m-5 fw-bold">Our Team.</h2>
+        <div class="row justify-content-center align-items-center">
+          <div class="col-sm-12 col-md-6 col-lg-4">
+            <div class="cards position-relative rounded-2 p-2">
+              <div class="overflow-hidden m-auto">
+                <img
+                  src="./img/imgi_8_testimonial-4.jpg"
+                  alt=""
+                  class="w-100 m-auto"
+                />
+                <div class="inner-cards text-center culr pt-4">
+                  <span class="fs-4 rounded-3">John Doe</span>
+                  <br />
+                  <span class="fw-semibold">Front-End Developer</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-12 col-md-6 col-lg-4">
+            <div class="cards p-2 position-relative rounded-2">
+              <div class="overflow-hidden">
+                <img
+                  src="./img/imgi_8_testimonial-4.jpg"
+                  alt=""
+                  class="w-100"
+                />
+                <div class="inner-cards text-center culr pt-4">
+                  <span class="fs-4 rounded-3">John Doe</span>
+                  <br />
+                  <span class="fw-semibold">Front-End Developer</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-sm-12 col-md-6 col-lg-4">
+            <div class="cards p-2 position-relative rounded-2">
+              <div class="overflow-hidden">
+                <img
+                  src="./img/imgi_8_testimonial-4.jpg"
+                  alt=""
+                  class="w-100"
+                />
+                <div class="inner-cards text-center culr pt-4">
+                  <span class="fs-4 rounded-3">John Doe</span>
+                  <br />
+                  <span class="fw-semibold">Front-End Developer</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- ========================================================== -->
+    <!-- contact start=============================================== -->
+    <div id="contact" class="container p-5">
+      <div class="contact p-5 m-5 h-100">
+        <h1 class="fw-bolder fs-1 text-center">Contact Us.</h1>
+        <div class="container-md p-5">
+          <div class="row">
+            <div class="col-md-12 col-lg-4 p-3">
+              <div class="item text-center p-2">
+                <div
+                  class="m-auto icon-contact d-flex justify-content-center align-items-center rounded rounded-circle border border-2 bg-body-secondary"
+                >
+                  <i
+                    class="fa-solid fa-arrow-pointer fa-flip-horizontal w-100"
+                    style="color: #171616"
+                  ></i>
+                </div>
+                <h1 class="text-center fs-4">address</h1>
+                <h6 class="text-muted">6834 Hollywood Blvd - Los Angeles CA</h6>
+              </div>
+            </div>
+            <div class="col-md-12 col-lg-4 p-3">
+              <div class="item text-center p-2">
+                <div
+                  class="m-auto icon-contact rounded rounded-circle d-flex justify-content-center align-items-center border border-2 bg-body-secondary"
+                >
+                  <i class="fa-solid fa-envelope" style="color: #000000"></i>
+                </div>
+                <h1 class="text-center fs-4">Email</h1>
+                <h6 class="text-muted">Support@website.com</h6>
+              </div>
+            </div>
+            <div class="col-md-12 col-lg-4 p-3">
+              <div class="item text-center p-2">
+                <div
+                  class="m-auto icon-contact rounded rounded-circle d-flex justify-content-center align-items-center border border-2 bg-body-secondary"
+                >
+                  <i class="fa-solid fa-phone" style="color: #000000"></i>
+                </div>
+                <h1 class="text-center fs-4">Phone</h1>
+                <h6 class="text-muted">+20 010 2517 8918</h6>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col p-3">
+            <input
+              type="text"
+              class="form-control bg-body-secondary"
+              placeholder="name"
+              aria-label="name"
+            />
+          </div>
+          <div class="col p-3">
+            <input
+              type="text"
+              class="form-control bg-body-secondary"
+              placeholder="email"
+              aria-label="email"
+            />
+          </div>
+        </div>
+        <div class="mb-3">
+          <label class="form-label bg-secondary"></label>
+          <textarea
+            class="form-control bg-body-secondary"
+            rows="3"
+            placeholder="message"
+          ></textarea>
+        </div>
+        <button
+          type="button"
+          class="btn btn-dark border-1 rounded-1 px-5 button"
+        >
+          submit
+        </button>
+      </div>
+    </div>
+
+    <!-- ============================================================== -->
+
+    <script src="./js/bootstrap.bundle.min.js"></script>
+
+    <!-- Load library from the CDN -->
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+
+    <!-- Setup and start animation! -->
+    <script>
+      var typed = new Typed("#element", {
+        strings: ["Designer", "Developer", "Freelancer", " Photographer"],
+        typeSpeed: 100,
+        loop: true,
+        loopcount: Infinity,
+        cursorChar: "|",
+        backDelay: 500,
+        startDelay: 200,
+      });
+    </script>
+  </body>
+</html>
